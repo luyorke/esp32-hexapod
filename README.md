@@ -5,13 +5,13 @@
 <table>
 <tr>
 <td width="38%" align="center">
-<a href="media/hexapod.mp4"><img src="media/hexapod.gif" width="280" alt="六足机器人整机俯视及 ESP32-C6 机载屏幕特写"></a>
+<a href="https://github.com/luyorke/esp32-hexapod/raw/refs/heads/main/media/hexapod.mp4"><img src="media/hexapod.gif" width="280" alt="六足机器人整机俯视及 ESP32-C6 机载屏幕特写"></a>
 </td>
 <td valign="middle">
 
 ### 真机演示
 
-[观看整机与机载屏幕特写 · 约 11 秒，无声 MP4](media/hexapod.mp4)
+[整机与机载屏幕特写 · 下载 10.6 秒无声 MP4](https://github.com/luyorke/esp32-hexapod/raw/refs/heads/main/media/hexapod.mp4)
 
 **运动控制**　ESP32-C5 每 20 ms 更新足端目标，经过逆运动学计算关节角度，由两块 PCA9685 驱动 18 路舵机。
 
