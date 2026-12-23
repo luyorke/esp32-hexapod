@@ -1,0 +1,21 @@
+# Generated files and per-machine settings
+**/.pio/
+**/build/
+**/managed_components/
+**/.vscode/
+**/.idea/
+**/sdkconfig
+**/sdkconfig.old
+**/__pycache__/
+*.bin
+*.elf
+*.map
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# The example header is tracked. The local password is private.
+/firmware/c5/include/ap_credentials.h
+/firmware/c6/components/lvgl/
